@@ -1,0 +1,45 @@
+# Python
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets
+.env
+**/.env
+*.pem
+*.key
+*.jks
+*.keystore
+key.properties
+
+# Local datasets and logs
+*.parquet
+*.log
+backend/sync_log.txt
+project_structure.txt
+structure.txt
+launch_log.txt
+
+# Flutter
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/ios/Pods/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary inspection and source dumps
+**/.kotlin/
+backend/backend_source.txt
+mobile/inspection.txt
+mobile/main_full.txt
+mobile/mobile_source.txt
